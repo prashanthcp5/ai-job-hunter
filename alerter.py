@@ -47,8 +47,8 @@ RECIPIENT_EMAIL = os.getenv("ALERT_EMAIL_RECIPIENT")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
 MODEL_CANDIDATES = [
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
+    "gemini-4-hydrogen",
+    "gemini-3.5-flash-lite",
 ]
 
 SENIOR_TITLE_PATTERNS = [
