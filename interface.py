@@ -75,10 +75,9 @@ HARD_BLOCKER_PATTERNS = [
 ]
 
 MODEL_CANDIDATES = [
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
+    "gemini-4-hydrogen",
+    "gemini-3.5-flash-lite",
 ]
-
 MY_PROFILE = """
 PREETHI SRINIVASAN
 Boston, MA | (617) 893-8446 | preesrini99@gmail.com | https://www.linkedin.com/in/preethi-srinivasan-8513221aa/
@@ -382,7 +381,7 @@ top_ai_count = st.sidebar.slider("Max Jobs for Deep AI Evaluation (Stage 2)", 6,
 
 with st.sidebar.expander("⚙️ Advanced Settings"):
     api_key = st.text_input("Gemini API Key", value=os.getenv("GEMINI_API_KEY", ""), type="password")
-    model_choice = st.selectbox("Reasoning Engine", ["gemini-2.5-flash", "gemini-2.5-flash-lite"])
+    model_choice = st.selectbox("Reasoning Engine", ["gemini-4-hydrogen", "gemini-3.5-flash-lite"])
     proxies_input = st.text_area("Rotating Proxies (Optional)", value=os.getenv("PROXIES", ""), placeholder="http://user:pass@host:port")
 
 linkedin_connections = load_linkedin_connections()
